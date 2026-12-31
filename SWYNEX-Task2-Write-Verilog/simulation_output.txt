@@ -1,0 +1,23 @@
+Digital Controller - Simulation Output
+Name: PITTALA SRI MANIKANTA
+Intern ID: SWX-APP-2026-901E2
+
+RST START STOP SENSOR | MOTOR ALARM READY
+ 0    0     0     0    |   0     1     0
+ 0    0     0     1    |   0     0     1
+ 0    0     1     0    |   0     1     0
+ 0    0     1     1    |   0     0     1
+ 0    1     0     0    |   0     1     0
+ 0    1     0     1    |   1     0     1
+ 0    1     1     0    |   0     1     0
+ 0    1     1     1    |   0     0     1
+ 1    0     0     0    |   0     0     0
+ 1    0     0     1    |   0     0     0
+ 1    0     1     0    |   0     0     0
+ 1    0     1     1    |   0     0     0
+ 1    1     0     0    |   0     0     0
+ 1    1     0     1    |   0     0     0
+ 1    1     1     0    |   0     0     0
+ 1    1     1     1    |   0     0     0
+
+All 16 combinations validated. Result: PASS
